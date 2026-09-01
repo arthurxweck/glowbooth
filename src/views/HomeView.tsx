@@ -3,7 +3,7 @@ import { ViewType } from '../types';
 import { Window } from '../components/Window';
 import { GelButton } from '../components/GelButton';
 import { Sticker } from '../components/Sticker';
-import { Camera, Sparkles, Save, Star, Heart, Cloud } from 'lucide-react';
+import { Camera, Sparkles, Save, Star, Heart, Cloud, Zap } from 'lucide-react';
 
 interface HomeViewProps {
   onChangeView: (view: ViewType) => void;
@@ -17,19 +17,23 @@ export const HomeView: React.FC<HomeViewProps> = ({ onChangeView }) => {
 
       {/* Left Column */}
       <div className="md:col-span-8 flex flex-col gap-8 relative z-10">
-        <Window title="glowbooth_welcome.exe">
+        <Window title="flazsnap_welcome.exe">
           <div className="flex flex-col md:flex-row gap-6 items-center">
             {/* Preview Box */}
-            <div className="w-full md:w-1/2 aspect-square bg-surface-container-highest rounded-xl border-4 border-tertiary-container relative scanlines overflow-hidden inset-bevel flex items-center justify-center group">
+            <div className="w-full md:w-1/2 aspect-square bg-surface-container-highest rounded-xl border-4 border-secondary-container relative scanlines overflow-hidden inset-bevel flex items-center justify-center group">
               <div 
                 className="absolute inset-0 bg-cover bg-center opacity-50 group-hover:opacity-100 transition-opacity"
-                style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuD95l2KBNNqjLh1jiRIqAJYL2ckoJZQhK_VQctcyNK_U-bievK8p2Ww5jc6kISYee3exdMM6knO-sKfupfVw9ndnJAMmhdLXsEKeu6iHyc_6fom_KIdCy1Rp_RCungk10-ggtgHNJTigQdkBm5Vy2xjDG0J1oEBlzMskENBV94Rm7f5FsSUgZEp9hL8VW7lDlKZcdytKlOf-BF06SCUnZQ1xMi61XnmRmzCxCZjLdiN-iwq8ol1w9guVaAo3rmQx4XxAzmdUMg8F5o')" }}
+                style={{ backgroundImage: "url('/jackinnanen_1788032513_3974624955789684656_274201060.jpg')" }}
               ></div>
               <span className="font-label-mono text-on-surface-variant z-10 bg-white/80 px-2 py-1 rounded shadow">your photo here</span>
             </div>
             {/* Hero Text */}
             <div className="w-full md:w-1/2 flex flex-col gap-4 text-center md:text-left">
-              <h2 className="font-headline-lg text-secondary drop-shadow-[2px_2px_0_#aef640]">Glowbooth</h2>
+              <div className="flex items-center justify-center md:justify-start">
+                <h2 className="font-headline-lg font-black text-transparent bg-clip-text bg-gradient-to-br from-yellow-300 to-orange-500 drop-shadow-[2px_2px_0_#ffffff] text-6xl tracking-tighter" style={{ WebkitTextStroke: '2px #ff8c00' }}>
+                  F<Zap className="inline text-yellow-400 fill-yellow-400 w-12 h-12 -mx-2 -mt-2" />AZ<br/>SNAP
+                </h2>
+              </div>
               <p className="font-body-lg text-on-surface-variant">a vintage y2k photo booth for your internet-core memories</p>
               <p className="font-label-mono text-outline">by thurzproject</p>
               <div className="flex flex-col sm:flex-row gap-4 mt-4">

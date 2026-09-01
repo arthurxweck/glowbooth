@@ -11,7 +11,7 @@ export const GalleryView: React.FC = () => {
       tag: 'CUTE',
       size: '12 KB',
       date: 'Oct 24, 2004',
-      image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBCWtgInT-3arXpN4pbcW7cWeUj1PRw6gCGyw4qNDiJ0-cD2nX0JByEIZfFSfQHwYkbhOY1HQ8At8fOBmqHmvdztPmzWfy9Wi1DmOuVjsq3TNvZi_iJCGHx0HP3uAvQEExq0WZFNiTOzy1023n3NQPxn2RElWyH0dQxbHauUd7SDzISTrxhQ9W5PWG6LzlSRUz9bKfLJ8hCH489NENNC8OSCaNRpTY4NYBMGYPNN1kb9AsUWBFOoAdsX-ygoak6cgCB3cJDGCCm70E",
+      image: "/adultsfx_1787344263_3968853567150341844_51821182502.jpg",
       tagColor: 'bg-tertiary-container text-on-tertiary-container'
     },
     {
@@ -20,7 +20,7 @@ export const GalleryView: React.FC = () => {
       tag: 'CYBER',
       size: '45 KB',
       date: 'Nov 12, 2004',
-      image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCrcVAHZSqO_IL2LG7b_44pJXGrlT4HPCQavZt_I4WtsObcX90CGEgP0wBBwenkXPYSns-r-S4vv3zqGFc6kdRNqvp0D03b6mODcAqzMo8fFGVFPFfFlLLaIVIsjLlhad0t81PbyRssnosOvdING1ZgXQz-DihqR50Gzk96je3mrNsU9-cIaqhl2pTo4HUhVuKbxsxPuM7qZeogYZ63DzQONMQdIZTfSxX7XenW8giv_BSHFuGI27jB8kP9KbAhVa9M-ApgwQ4OppI",
+      image: "/adultsfx_1787344263_3968853346035027102_51821182502.jpg",
       tagColor: 'bg-primary-container text-on-primary-container'
     },
     {
@@ -29,7 +29,7 @@ export const GalleryView: React.FC = () => {
       tag: 'DREAMY',
       size: '88 KB',
       date: 'Dec 01, 2004',
-      image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBXqSJ06jjbMWPphtEgna0N7AjK4H84CnrsK5CPvrx4X2FBEyhJuwPiZInVzB2wIhyDrZGVO6XYcZ0hOCvN_or5PpLh8MmqWZCMxBitoJKQrfKHxpj2duopw1bfa-JPVnwR0yUuKYXjF2cncR3S8gZjDsLs9A5O4F1WVb9d0q4zI_7Rp6tEufNET4KK0PU11ADZ65izxiujEzgJGksbicTw6tK6qxAsOhLGwUWYkj5g-KtGvWx1nnKgP8-vUrKZHt_ZJ-GMqWkjak0",
+      image: "/jackinnanen_1788032513_3974624955789684656_274201060.jpg",
       tagColor: 'bg-surface-container-highest text-on-surface'
     },
     {
@@ -38,7 +38,7 @@ export const GalleryView: React.FC = () => {
       tag: 'VINTAGE',
       size: '24 KB',
       date: 'Jan 15, 2005',
-      image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCExxyzn1aohFZvpdtTyf_dHMiT2AhLmEnyqUv9yODZFLtl7XrHd24Zv6PGhzfCo0Q6dVqtFNt6t5x7YrI182ezS--fr2xP4mdeTkS6vIdxtSF2lwX1R2nWqMkIIRuOwTw_iXPgihtnc7j6nmxa7WnP9M9QDLGVrAKbe9_VXXYj9eIKAejTU8NFULWvJdiLIvLq3JCRLMXKV735UHn0_TvybGredYIRGkvX78mVp5fQtWuKjyfz0hH029g4TI_vU_oFSdC-uY7v1Vw",
+      image: "/jackinnanen_1788032513_3974624953365306465_274201060.jpg",
       tagColor: 'bg-error-container text-on-error-container'
     },
     {
@@ -47,7 +47,7 @@ export const GalleryView: React.FC = () => {
       tag: 'CYBER',
       size: '156 KB',
       date: 'Feb 22, 2005',
-      image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCa8ODrWwk3mILWgj4yMyRFYqtev--kRlR_IyHOZuQbrOsLQ5U3-N3tzOOJV6pyYIRF0WsWxgm0eJMnR2zvwD1Qbx2pMd1JHeWlX2ixyL2i4PD2UbxfB5YCrtKIVW5iyhjfaWTH66pGqqXfSU7J1IcIxSnRHZP1zf18ANAsvyGcq713TZF8Ul0YIl5Z204X62DBnzgLFFmQS_ic7o-aZLEIbhqZVsV5h8bxuNYGLDJYY_uEsCWHUsBYjkBl9KFc5xPasdBp0f50cys",
+      image: "/jackinnanen_1788032513_3974624939599578895_274201060.jpg",
       tagColor: 'bg-tertiary-container text-on-tertiary-container'
     },
   ];

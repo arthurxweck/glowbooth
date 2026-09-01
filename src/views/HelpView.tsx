@@ -9,7 +9,7 @@ export const HelpView: React.FC = () => {
       
       {/* Left Column: About & FAQ */}
       <div className="lg:col-span-8 flex flex-col gap-6">
-        <Window title="About_Glowbooth.txt" headerColor="bg-secondary">
+        <Window title="About_Flazsnap.txt" headerColor="bg-secondary">
           <div className="flex flex-col h-full -mx-4 -mb-4">
             <div className="bg-surface-container-high border-b border-outline-variant flex px-2 py-1 gap-4 font-label-mono text-xs text-on-surface-variant">
               <span className="hover:text-secondary cursor-pointer">File</span>
@@ -19,8 +19,8 @@ export const HelpView: React.FC = () => {
             </div>
             
             <div className="p-4 flex-grow bg-white inset-bevel m-2">
-              <h1 className="font-headline-lg text-secondary mb-4 drop-shadow-[2px_2px_0px_rgba(174,246,64,0.5)]">Welcome to Glowbooth.</h1>
-              <p className="mb-4 text-on-surface font-body-md">Developed by <span className="font-bold text-secondary">thurzproject</span>, Glowbooth is your personal portal back to the era of hyper-expressive desktop personalization.</p>
+              <h1 className="font-headline-lg text-secondary mb-4 drop-shadow-[2px_2px_0px_rgba(255,215,0,0.5)]">Welcome to Flazsnap.</h1>
+              <p className="mb-4 text-on-surface font-body-md">Developed by <span className="font-bold text-secondary">thurzproject</span>, Flazsnap is your personal portal back to the era of hyper-expressive desktop personalization.</p>
               <p className="mb-4 text-on-surface font-body-md">We believe digital spaces should feel tangible, vibrant, and deeply yours. Snap photos, slap on holographic stickers, and save memories with that classic skeuomorphic gloss.</p>
               
               <div className="mt-8 p-4 bg-surface-container-low border border-dashed border-outline rounded">
@@ -53,7 +53,7 @@ export const HelpView: React.FC = () => {
             </div>
             <div>
               <h4 className="font-button-text text-secondary mb-1">Q: Mobile compatibility?</h4>
-              <p className="text-sm text-on-surface font-body-md">Glowbooth works beautifully on mobile! The UI condenses into a streamlined app-like experience with a bottom taskbar for easy thumb navigation.</p>
+              <p className="text-sm text-on-surface font-body-md">Flazsnap works beautifully on mobile! The UI condenses into a streamlined app-like experience with a bottom taskbar for easy thumb navigation.</p>
             </div>
           </div>
         </Window>

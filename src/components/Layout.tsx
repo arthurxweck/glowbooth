@@ -35,7 +35,7 @@ export const Layout: React.FC<LayoutProps> = ({ currentView, onChangeView, child
       {/* TopAppBar */}
       <header className="bg-white/60 backdrop-blur-md dark:bg-surface-container/60 docked full-width top-0 border-b-2 border-outline-variant bg-white/60 backdrop-blur-md border-b-2 border-white shadow-[4px_4px_0px_0px_rgba(0,0,0,0.2)] flex justify-between items-center w-full px-4 h-12 z-50 fixed">
         <div className="flex items-center gap-4">
-          <h1 className="font-headline-md text-headline-md font-extrabold text-secondary dark:text-secondary-fixed">Glowbooth</h1>
+          <h1 className="font-headline-md text-headline-md font-extrabold text-secondary dark:text-secondary-fixed">Flazsnap</h1>
           <nav className="hidden md:flex gap-4 font-label-mono text-label-mono">
             <span className="text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container cursor-pointer px-2 py-1">File</span>
             <span className="text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container cursor-pointer px-2 py-1">Edit</span>
@@ -55,7 +55,7 @@ export const Layout: React.FC<LayoutProps> = ({ currentView, onChangeView, child
         {/* Sidebar */}
         <aside className="hidden md:flex flex-col p-4 gap-4 bg-surface-container-low/80 dark:bg-surface-dim/80 fixed left-0 top-12 h-[calc(100vh-96px)] w-64 border-r-2 border-outline-variant shadow-[4px_0px_0px_0px_rgba(0,0,0,0.1)] transition-all z-40">
           <div className="mb-4">
-            <h2 className="font-headline-md text-headline-md text-secondary">GLOWBOOTH</h2>
+            <h2 className="font-headline-md text-headline-md text-secondary">FLAZSNAP</h2>
             <p className="font-label-mono text-xs opacity-70">v1.0.4-stable</p>
           </div>
           

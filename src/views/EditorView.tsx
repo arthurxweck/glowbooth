@@ -46,7 +46,7 @@ export const EditorView: React.FC<EditorViewProps> = ({ onChangeView, capturedIm
         });
         const dataUrl = canvas.toDataURL('image/jpeg', 0.9);
         const link = document.createElement('a');
-        link.download = `glowbooth_edit_${Date.now()}.jpg`;
+        link.download = `flazsnap_edit_${Date.now()}.jpg`;
         link.href = dataUrl;
         document.body.appendChild(link);
         link.click();
@@ -257,7 +257,7 @@ export const EditorView: React.FC<EditorViewProps> = ({ onChangeView, capturedIm
             }}
           >
             <div className={`w-full h-full ${capturedImages.length > 1 ? 'grid gap-1 bg-black p-1 ' + (capturedImages.length === 2 ? 'grid-cols-2' : 'grid-cols-2 grid-rows-2') : ''}`}>
-              {(capturedImages.length ? capturedImages : ["https://lh3.googleusercontent.com/aida-public/AB6AXuDMEu8az8O6IJhlHKpbzEovCSuguMyBalllJB423dZj1EGN6lLoho0TdxMRe7vHPMn9ipXEWWV0JBDoG8UucxUc1H_ylgNfzcTCBMSzGvgEBvBSjpAc81IoeuVVWPHmkU_I2aPO1YWG2Knkl3N_XdGemyWSdPvDNS1Lj_e5qDqZOpIKRlxKDRz6GomS6SZnJn5Lh5ojOpTJA--_pFEZZzaYemdB37HvgHXZEAAafYer4Qv81bXs7SgQM0Go2DQ_ylrnimkfogpV2ts"]).map((src, idx) => (
+              {(capturedImages.length ? capturedImages : ["/adultsfx_1787344263_3968853567150341844_51821182502.jpg"]).map((src, idx) => (
                 <img 
                   key={idx}
                   src={src} 

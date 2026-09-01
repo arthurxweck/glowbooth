@@ -25,7 +25,7 @@ export const PreviewView: React.FC<PreviewViewProps> = ({ onChangeView, captured
         });
         const dataUrl = canvas.toDataURL('image/jpeg', 0.9);
         const link = document.createElement('a');
-        link.download = `glowbooth_${layout}.jpg`;
+        link.download = `flazsnap_${layout}.jpg`;
         link.href = dataUrl;
         document.body.appendChild(link);
         link.click();
@@ -57,10 +57,10 @@ export const PreviewView: React.FC<PreviewViewProps> = ({ onChangeView, captured
               {layout === 'strip' ? (
                 <div className="flex flex-col gap-3">
                   {(capturedImages.length > 0 ? capturedImages : [
-                    "https://lh3.googleusercontent.com/aida-public/AB6AXuBMSWybfVx8EEMLnyiWPMwcpdBMiSj6tEVKeAn2reqY3wI_W6OvxAlhwYKg3U4M71kaIDuPhaS9bec9k_aecpNfY3i4NLWNn4216YwQ-jZRmLJrG_4rlw-Xr0zecs1-61163eqNeu2Bhbjk4rIb--7qqykTP4Y6ho8iPeWzLcWRyLDpO-C5BdW7t_bqWvdiyVs0jm3OmYfWZWK06__6tk6-FRBumop4LNMu8CXpSmgJH7y8b6AC8cZRPMWLqvhTSZvihS9w6dsUquw",
-                    "https://lh3.googleusercontent.com/aida-public/AB6AXuB70aOoecd656j6HBd5JZ-hepkeY0HLMhwJhW926kiZ7EKZGGIAKwJnWs3fOOs_ItRPWp-iOWh2DWb-Na07I5eS7GDzVwb85Ejc8iRWTXUSSaBx6E1WrNOfuonGKpvTxqj1UxtzXKCUZKnrbMtPYcxsJ24Q_1wok5so29EhPuMxzg7fJD4vkEH8otVPAPeCeF3oQytzYOIsVCuhU6PQvldvnDQ4SwM5xTvHaFlTzUP6o3sMQNb7lYPmm8TUxThRqXMt6hC-pAYG3mE",
-                    "https://lh3.googleusercontent.com/aida-public/AB6AXuB6E8uWx_Ppfk5bnLZ8GGrnUGF0Ysh_g7PXpSXOHpwCePKBZETxJRl7T6vhPISr7W6sQgVcsxbUr6Xx6giHcQWSarupNXvaLZqzDK100rIq-Ejk2Jeh32Nt_clbXbVff3CqG-ACxVLnIAy1V_AXxiDSpERjHso3kDLMR95v4ygxS2_LlzVChEo7Jfd20Ldd56K7v7WCZOpKSV5mshpp2fTa0kzWQNk-iKRXA-lpYwfTxTqpcIVtKwZIJDL45BT0Q5d_i1EKTIAMqdg",
-                    "https://lh3.googleusercontent.com/aida-public/AB6AXuAo3uand5anJf2zTi5RCFfC36GLUGtw66vuIDKoewTrfGHR3sDZSVpOKBPAhfyabc1zr1wzSqULAiMerHsrszD4uE-v92nQHB3sfz39eqtAf3OACyQpSj28lzcbS-VK61KUekskMVYNIIK8cYl6k_W6WzR8JrEAIVjUEF46N8WmsROLb-Jo4PSPolC7gv5MyI23qHvegGnWTVG81vgTZ6ygCSV9UF954gWFZy2DgKVjaj0dn5lJiRwGnob3bGPoLSoMWqYbWC9M-M8"
+                    "/adultsfx_1787344263_3968853567150341844_51821182502.jpg",
+                    "/adultsfx_1787344263_3968853346035027102_51821182502.jpg",
+                    "/jackinnanen_1788032513_3974624955789684656_274201060.jpg",
+                    "/jackinnanen_1788032513_3974624953365306465_274201060.jpg"
                   ]).slice(0, 4).map((src, i) => (
                     <div key={i} className="aspect-[4/3] bg-surface-container border border-outline-variant overflow-hidden">
                       <img src={src} alt={`Photo ${i + 1}`} className="w-full h-full object-cover" />
@@ -70,10 +70,10 @@ export const PreviewView: React.FC<PreviewViewProps> = ({ onChangeView, captured
               ) : (
                 <div className="grid grid-cols-2 gap-3">
                   {(capturedImages.length > 0 ? capturedImages : [
-                    "https://lh3.googleusercontent.com/aida-public/AB6AXuBMSWybfVx8EEMLnyiWPMwcpdBMiSj6tEVKeAn2reqY3wI_W6OvxAlhwYKg3U4M71kaIDuPhaS9bec9k_aecpNfY3i4NLWNn4216YwQ-jZRmLJrG_4rlw-Xr0zecs1-61163eqNeu2Bhbjk4rIb--7qqykTP4Y6ho8iPeWzLcWRyLDpO-C5BdW7t_bqWvdiyVs0jm3OmYfWZWK06__6tk6-FRBumop4LNMu8CXpSmgJH7y8b6AC8cZRPMWLqvhTSZvihS9w6dsUquw",
-                    "https://lh3.googleusercontent.com/aida-public/AB6AXuB70aOoecd656j6HBd5JZ-hepkeY0HLMhwJhW926kiZ7EKZGGIAKwJnWs3fOOs_ItRPWp-iOWh2DWb-Na07I5eS7GDzVwb85Ejc8iRWTXUSSaBx6E1WrNOfuonGKpvTxqj1UxtzXKCUZKnrbMtPYcxsJ24Q_1wok5so29EhPuMxzg7fJD4vkEH8otVPAPeCeF3oQytzYOIsVCuhU6PQvldvnDQ4SwM5xTvHaFlTzUP6o3sMQNb7lYPmm8TUxThRqXMt6hC-pAYG3mE",
-                    "https://lh3.googleusercontent.com/aida-public/AB6AXuB6E8uWx_Ppfk5bnLZ8GGrnUGF0Ysh_g7PXpSXOHpwCePKBZETxJRl7T6vhPISr7W6sQgVcsxbUr6Xx6giHcQWSarupNXvaLZqzDK100rIq-Ejk2Jeh32Nt_clbXbVff3CqG-ACxVLnIAy1V_AXxiDSpERjHso3kDLMR95v4ygxS2_LlzVChEo7Jfd20Ldd56K7v7WCZOpKSV5mshpp2fTa0kzWQNk-iKRXA-lpYwfTxTqpcIVtKwZIJDL45BT0Q5d_i1EKTIAMqdg",
-                    "https://lh3.googleusercontent.com/aida-public/AB6AXuAo3uand5anJf2zTi5RCFfC36GLUGtw66vuIDKoewTrfGHR3sDZSVpOKBPAhfyabc1zr1wzSqULAiMerHsrszD4uE-v92nQHB3sfz39eqtAf3OACyQpSj28lzcbS-VK61KUekskMVYNIIK8cYl6k_W6WzR8JrEAIVjUEF46N8WmsROLb-Jo4PSPolC7gv5MyI23qHvegGnWTVG81vgTZ6ygCSV9UF954gWFZy2DgKVjaj0dn5lJiRwGnob3bGPoLSoMWqYbWC9M-M8"
+                    "/adultsfx_1787344263_3968853567150341844_51821182502.jpg",
+                    "/adultsfx_1787344263_3968853346035027102_51821182502.jpg",
+                    "/jackinnanen_1788032513_3974624955789684656_274201060.jpg",
+                    "/jackinnanen_1788032513_3974624953365306465_274201060.jpg"
                   ]).slice(0, 4).map((src, i) => (
                     <div key={i} className="aspect-[4/3] bg-surface-container border border-outline-variant overflow-hidden">
                       <img src={src} alt={`Photo ${i + 1}`} className="w-full h-full object-cover" />
@@ -83,7 +83,7 @@ export const PreviewView: React.FC<PreviewViewProps> = ({ onChangeView, captured
               )}
 
               <div className="mt-4 text-center">
-                <span className="font-headline-md text-secondary font-black tracking-tight">GLOWBOOTH</span>
+                <span className="font-headline-md text-secondary font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-yellow-500 to-orange-500">FLAZSNAP</span>
               </div>
             </div>
           </div>

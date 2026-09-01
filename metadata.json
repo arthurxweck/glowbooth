@@ -1,5 +1,5 @@
 {
-  "name": "Glowbooth",
+  "name": "Flazsnap",
   "description": "A retro Y2K-style photo booth",
   "requestFramePermissions": [
     "camera"
